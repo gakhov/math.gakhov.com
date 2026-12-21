@@ -11,15 +11,9 @@
   <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
   <link rel="stylesheet" href="style.css?v=1c6cf26c">
   <script>
-    // Open the page in the browser's language; German is the default for everyone else.
-    (function () {
-      var langs = navigator.languages || [navigator.language || ""];
-      for (var i = 0; i < langs.length; i++) {
-        var l = (langs[i] || "").slice(0, 2).toLowerCase();
-        if (l === "ru" || l === "de" || l === "en") { location.replace(l + "/"); return; }
-      }
-      location.replace("de/");
-    })();
+    // German is the main edition (its volume is published): everyone lands on it, whatever the browser's language.
+    // The other languages are one click away in the page's language switch.
+    location.replace("de/");
   </script>
 </head>
 <body class="root">
