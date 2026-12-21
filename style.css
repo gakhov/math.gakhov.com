@@ -60,7 +60,7 @@ body.root header { padding-top: 5rem; }
 @media (max-width: 30rem) { h1 { font-size: 1.6rem; } .volumes { grid-template-columns: repeat(2, 1fr); } }
 .volume .shop img { box-shadow: none; border-radius: 0; }
 .volume .shop img.amazon-badge { width: 140px; height: auto; }
-.volume .shop img.bod-logo { width: 150px; height: auto; }
+.volume .shop img.bod-logo { width: 122px; height: auto; }
 .volume .shop img.thalia-logo { width: 110px; height: auto; }
 .shop-note { font-size: 0.8rem; font-weight: 400; color: var(--muted); }
 .shop-pre { font-size: 1.05rem; font-weight: 400; color: #232f3e; line-height: 1; }
@@ -75,3 +75,7 @@ body.root header { padding-top: 5rem; }
 .contest-name { margin-top: 0.7rem; font-weight: 700; line-height: 1.25; }
 .contest-text { margin-top: 0.3rem; font-size: 0.85rem; line-height: 1.4; color: var(--muted); }
 footer .rights { font-size: 0.75rem; line-height: 1.45; margin-top: 0.75rem; }
+.shop { position: relative; overflow: hidden; }
+.shop-badge { position: absolute; right: -34px; bottom: 16px; width: 124px; padding: 0.12rem 0; text-align: center; transform: rotate(-45deg);
+  background: var(--blue); color: #fff; font-size: 0.55rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.shop.bod { padding-right: 2.6rem; padding-left: 0.4rem; min-height: 5.2rem; }
