@@ -29,7 +29,8 @@ h2 { font-size: 1.4rem; margin: 0 0 1rem; }
 
 .button { display: inline-block; padding: 0.55rem 1.1rem; border-radius: 6px; background: var(--blue); color: #fff;
           text-decoration: none; font-weight: 700; }
-.shops { display: flex; flex-direction: column; gap: 0.4rem; margin-top: 0.3rem; }
+.shops { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; margin-top: 0.3rem; }
+.shops .sample, .shops .shop.bod { grid-column: 1 / -1; }
 .shops-label { font-size: 0.85rem; color: var(--muted); }
 .shop { display: flex; flex-direction: column; gap: 0.25rem; align-items: center; justify-content: center; min-height: 4.2rem; padding: 0.6rem 0; background: #fff; border-color: #bbb; border-radius: 6px; font-weight: 700;
   font-size: 0.95rem; text-decoration: none; border: 1px solid #bbb; }
@@ -83,3 +84,8 @@ footer .rights { font-size: 0.75rem; line-height: 1.45; margin-top: 0.75rem; }
    so the pointer stays a hand over the whole button. */
 .shop img { pointer-events: none; -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }
 .shop::after { content: ""; position: absolute; inset: 0; }
+/* Thalia and Amazon: half size, side by side under the BoD button. */
+.shop.thalia, .shop.amazon { min-height: 0; padding: 0.45rem 0; gap: 0.15rem; }
+.shop.thalia .shop-pre { font-size: 0.6rem; }
+.volume .shop img.thalia-logo { width: 55px; }
+.volume .shop img.amazon-badge { width: 70px; }
