@@ -60,3 +60,4 @@ body.root header { padding-top: 5rem; }
 .volume .shop img.bod-logo { width: 150px; height: auto; }
 .volume .shop img.thalia-logo { width: 110px; height: auto; }
 .shop-note { font-size: 0.8rem; font-weight: 400; color: var(--muted); }
+.shop-pre { font-size: 1.05rem; font-weight: 400; color: #232f3e; line-height: 1; }
