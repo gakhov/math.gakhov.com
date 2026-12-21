@@ -29,6 +29,7 @@ h2 { font-size: 1.4rem; margin: 0 0 1rem; }
 
 .button { display: inline-block; padding: 0.55rem 1.1rem; border-radius: 6px; background: var(--blue); color: #fff;
           text-decoration: none; font-weight: 700; }
+.sample { display: block; margin-top: 0.4rem; font-size: 0.9rem; }
 .button.small { padding: 0.3rem 0.8rem; font-size: 0.9rem; margin-top: 0.3rem; }
 .button.youtube { background: #ff0000; display: inline-flex; align-items: center; gap: 0.55rem; }
 .button.youtube:hover { background: #cc0000; }
