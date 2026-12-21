@@ -31,13 +31,11 @@ h2 { font-size: 1.4rem; margin: 0 0 1rem; }
           text-decoration: none; font-weight: 700; }
 .shops { display: flex; flex-direction: column; gap: 0.4rem; margin-top: 0.3rem; }
 .shops-label { font-size: 0.85rem; color: var(--muted); }
-.shop { display: flex; align-items: center; justify-content: center; height: 2.3rem; border-radius: 6px; font-weight: 700;
-  font-size: 0.95rem; text-decoration: none; border: 1px solid transparent; }
-.shop.amazon { background: #fff; border-color: #bbb; height: auto; padding: 0.7rem 0; }
+.shop { display: flex; flex-direction: column; gap: 0.25rem; align-items: center; justify-content: center; min-height: 4.2rem; padding: 0.6rem 0; background: #fff; border-color: #bbb; border-radius: 6px; font-weight: 700;
+  font-size: 0.95rem; text-decoration: none; border: 1px solid #bbb; }
+.shop.amazon { min-height: 0; }
 .shop.amazon:hover { border-color: #232f3e; }
-.shop.thalia { background: #fff; border-color: #bbb; }
 .shop.thalia:hover { border-color: #005c2e; }
-.shop.bod { background: #fff; border-color: #bbb; }
 .shop.bod:hover { border-color: #265aa6; }
 .sample { display: block; margin-top: 0.4rem; font-size: 0.9rem; }
 .button.small { padding: 0.3rem 0.8rem; font-size: 0.9rem; margin-top: 0.3rem; }
@@ -57,6 +55,8 @@ body.root header { padding-top: 5rem; }
 .langs-big { font-size: 1.25rem; margin-top: 1.5rem; }
 
 @media (max-width: 30rem) { h1 { font-size: 1.6rem; } .volumes { grid-template-columns: repeat(2, 1fr); } }
-.volume .shop img { width: auto; height: 1.3rem; box-shadow: none; border-radius: 0; }
+.volume .shop img { box-shadow: none; border-radius: 0; }
 .volume .shop img.amazon-badge { width: 140px; height: auto; }
-.volume .shop img.bod-logo { width: 63px; height: 30px; }
+.volume .shop img.bod-logo { width: 150px; height: auto; }
+.volume .shop img.thalia-logo { width: 110px; height: auto; }
+.shop-note { font-size: 0.8rem; font-weight: 400; color: var(--muted); }
