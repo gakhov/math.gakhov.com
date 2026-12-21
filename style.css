@@ -79,3 +79,7 @@ footer .rights { font-size: 0.75rem; line-height: 1.45; margin-top: 0.75rem; }
 .shop-star { position: absolute; bottom: 0.3rem; right: 0.3rem; width: 1.05rem; height: 1.05rem; color: #e0a100; }
 .shop-star svg { display: block; width: 100%; height: 100%; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* A logo inside a shop button is part of the link: no text recognition (macOS Live Text), selection or dragging on it,
+   so the pointer stays a hand over the whole button. */
+.shop img { pointer-events: none; -webkit-user-select: none; user-select: none; -webkit-user-drag: none; }
+.shop::after { content: ""; position: absolute; inset: 0; }
