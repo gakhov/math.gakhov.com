@@ -37,7 +37,8 @@ h2 { font-size: 1.4rem; margin: 0 0 1rem; }
 .shop.amazon:hover { border-color: #232f3e; }
 .shop.thalia { background: #fff; border-color: #bbb; }
 .shop.thalia:hover { border-color: #005c2e; }
-.shop.bod { background: var(--blue); color: #fff; }
+.shop.bod { background: #fff; border-color: #bbb; }
+.shop.bod:hover { border-color: #265aa6; }
 .sample { display: block; margin-top: 0.4rem; font-size: 0.9rem; }
 .button.small { padding: 0.3rem 0.8rem; font-size: 0.9rem; margin-top: 0.3rem; }
 .button.youtube { background: #ff0000; display: inline-flex; align-items: center; gap: 0.55rem; }
@@ -58,3 +59,4 @@ body.root header { padding-top: 5rem; }
 @media (max-width: 30rem) { h1 { font-size: 1.6rem; } .volumes { grid-template-columns: repeat(2, 1fr); } }
 .volume .shop img { width: auto; height: 1.3rem; box-shadow: none; border-radius: 0; }
 .volume .shop img.amazon-badge { width: 140px; height: auto; }
+.volume .shop img.bod-logo { width: 63px; height: 30px; }
