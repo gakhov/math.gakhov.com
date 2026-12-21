@@ -75,5 +75,3 @@ body.root header { padding-top: 5rem; }
 .contest-name { margin-top: 0.7rem; font-weight: 700; line-height: 1.25; }
 .contest-text { margin-top: 0.3rem; font-size: 0.85rem; line-height: 1.4; color: var(--muted); }
 footer .rights { font-size: 0.75rem; line-height: 1.45; margin-top: 0.75rem; }
-.shop-word { font-weight: 700; font-size: 1rem; color: var(--ink); }
-.contest { padding-top: 1.1rem; }
